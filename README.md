@@ -1,4 +1,4 @@
-# Görüşme Takvimi — Web v0.1.1
+# Görüşme Takvimi — Web v0.1.2
 Bilişim Kalem
 ## GitHub Pages ile yayınlama
 1. GitHub üzerinde `gorusme-takvimi` adlı public depo oluşturun.
@@ -14,3 +14,6 @@ Gün, hafta, ay ve yıl filtreleri; kayıt oluşturma ve sayfa yenileme sonrası
 
 ## v0.1.1
 Saat ve dakika ayrı seçim kutularıdır: 00–23 saat ve 00–59 dakika. AM/PM gösterilmez. Veri formatı değişmediği için mevcut yerel kayıtlar korunur. Güncellemek için index.html, app.js ve style.css dosyalarını mevcut GitHub deponuzda değiştirin.
+
+## v0.1.2
+Firma / şahıs / belirtilmedi seçimi, isteğe bağlı firma ve kişi adları. Eski kayıtlar ve eski JSON yedekleriyle uyumludur; depolama anahtarı değişmedi. Güncellemede üç dosyayı (index.html, app.js, style.css) birlikte değiştirin.

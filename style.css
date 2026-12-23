@@ -2,3 +2,13 @@
 
 /* 24-hour controls: never depend on the operating system 12/24h preference. */
 .date-fields{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:9px;align-items:center}.time-fields{display:flex;align-items:center;gap:4px;min-width:0}.time-fields select{flex:1;min-width:0;width:100%;max-width:none;font-size:1rem;padding:10px 20px 10px 8px}.time-fields span{color:var(--muted);font-weight:600}.date-fields input[type=date]{min-width:0;width:100%;padding-inline:8px}@media(max-width:360px){.date-fields{grid-template-columns:1fr}.time-fields select{width:auto}}
+
+/* Contact identity */
+.party-picker{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:5px;background:#f1f4f9;padding:4px;border-radius:9px}
+.party-picker button{font-size:.87rem;min-height:36px;color:#536783;padding:6px 4px}
+.party-picker button.active{color:var(--blue);background:#fff;box-shadow:0 1px 4px #27364b1a}
+.party-fields{display:grid;gap:8px}.party-field{display:flex;flex-direction:column;gap:7px}
+.party-fields[hidden],.party-field[hidden]{display:none}
+.meeting-party{display:flex;flex-wrap:wrap;gap:4px 15px;margin:0 0 7px;color:#3e5270;font-size:.88rem;line-height:1.45;overflow-wrap:anywhere}
+.meeting-party strong{font-weight:650;color:#31476a}
+@media(max-width:600px){.meeting-party{display:grid;gap:3px}}
