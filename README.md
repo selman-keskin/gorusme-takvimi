@@ -1,4 +1,4 @@
-# Görüşme Takvimi — Web v0.1.2
+# Görüşme Takvimi — Web v0.1.4
 Bilişim Kalem
 ## GitHub Pages ile yayınlama
 1. GitHub üzerinde `gorusme-takvimi` adlı public depo oluşturun.
@@ -17,3 +17,9 @@ Saat ve dakika ayrı seçim kutularıdır: 00–23 saat ve 00–59 dakika. AM/PM
 
 ## v0.1.2
 Firma / şahıs / belirtilmedi seçimi, isteğe bağlı firma ve kişi adları. Eski kayıtlar ve eski JSON yedekleriyle uyumludur; depolama anahtarı değişmedi. Güncellemede üç dosyayı (index.html, app.js, style.css) birlikte değiştirin.
+
+## v0.1.3
+Firma ve şahıs görüşmelerinde birden çok kişi, ayrı ünvan ve ad soyad alanları, ekleme/kaldırma ve kartta katılımcılar. Eski tek kişili kayıtlar ve yedekler yeni biçimde okunabilir. Mevcut depolama anahtarı korunmuştur.
+
+## v0.1.4
+Üst başlıkta anlık arama; görüşme başlığı, firma, tüm kişi adları, ünvanlar ve tam not içeriği aranır. Türkçe karakter ve büyük/küçük harf toleransı, çok kelimeli arama, dönem filtresi ve takvim göstergeleriyle birlikte çalışır. Depolama biçimi değişmedi.

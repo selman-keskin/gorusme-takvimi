@@ -12,3 +12,27 @@
 .meeting-party{display:flex;flex-wrap:wrap;gap:4px 15px;margin:0 0 7px;color:#3e5270;font-size:.88rem;line-height:1.45;overflow-wrap:anywhere}
 .meeting-party strong{font-weight:650;color:#31476a}
 @media(max-width:600px){.meeting-party{display:grid;gap:3px}}
+
+/* Multiple meeting participants */
+.people-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.people-heading label{margin:0}
+.add-person{background:#edf3ff;color:var(--blue);padding:6px 10px;min-height:34px;font-size:.84rem;white-space:nowrap}
+.add-person:hover{background:#dce8ff}
+.people-list{display:grid;gap:8px}
+.person-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) 34px;align-items:center;gap:7px}
+.person-row input{min-width:0;padding:10px 8px}
+.person-remove{min-height:38px;width:34px;padding:0;color:#b43341;border:1px solid #ead5d9;background:#fff;line-height:1;font-size:1.25rem}
+.person-remove:hover{background:#fff0f1}
+@media(max-width:360px){.person-row{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) 30px;gap:4px}.person-remove{width:30px}.person-row input{font-size:.85rem;padding-inline:5px}}
+
+/* Header search, responsive */
+.top-inner{gap:16px}
+.header-search{display:flex;flex:1;align-items:center;gap:9px;max-width:450px;min-width:0;padding:0 11px;border:1px solid #d6dfed;border-radius:10px;background:#f5f7fb}
+.header-search:focus-within{border-color:#8eaef1;box-shadow:0 0 0 2px #cbdcff80}
+.header-search>svg{flex:none;color:#75859d;width:19px;height:19px}
+.header-search input{width:100%;min-width:0;flex:1;background:transparent;border:0;outline:none;padding:11px 0;font-size:.9rem}
+.header-search input:focus-visible{outline:none}
+.header-search input::-webkit-search-cancel-button{display:none}
+.header-search #clearSearch{min-width:27px;min-height:30px;padding:0;color:#667891;font-size:1.25rem;font-weight:400}
+.header-search #clearSearch[hidden]{display:none}
+@media(max-width:700px){.top-inner{flex-wrap:wrap;gap:10px}.top-inner .brand{flex:1}.top-inner #backup{order:1}.header-search{order:2;flex-basis:100%;max-width:none}}
