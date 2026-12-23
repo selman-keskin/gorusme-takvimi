@@ -1,4 +1,4 @@
-# Görüşme Takvimi — Web v0.1
+# Görüşme Takvimi — Web v0.1.1
 Bilişim Kalem
 ## GitHub Pages ile yayınlama
 1. GitHub üzerinde `gorusme-takvimi` adlı public depo oluşturun.
@@ -11,3 +11,6 @@ Herhangi bir npm bağımlılığı veya sunucu yoktur. HTML, CSS ve JavaScript d
 Kayıtlar bu tarayıcının yerel depolamasına yazılır; GitHub'a veya başka bir sunucuya gönderilmez. Tarayıcı verisi temizlenirse silinebilir ve farklı adres/cihazlarda otomatik görünmez. Düzenli olarak JSON yedeği alın.
 ## Testler
 Gün, hafta, ay ve yıl filtreleri; kayıt oluşturma ve sayfa yenileme sonrası kalıcılık, web prototipinde tarayıcıyla kontrol edilmiştir. GitHub hesabında henüz canlı yayın yapılmamıştır.
+
+## v0.1.1
+Saat ve dakika ayrı seçim kutularıdır: 00–23 saat ve 00–59 dakika. AM/PM gösterilmez. Veri formatı değişmediği için mevcut yerel kayıtlar korunur. Güncellemek için index.html, app.js ve style.css dosyalarını mevcut GitHub deponuzda değiştirin.

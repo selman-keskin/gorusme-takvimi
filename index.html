@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Görüşme Takvimi</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=0.1.1">
 </head>
 <body>
 <header class="top"><div class="top-inner"><div class="brand"><div class="brand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 3 3 5-5"/></svg></div><div><h1>Görüşme Takvimi</h1><p>Bilişim Kalem</p></div></div><button id="backup" class="ghost" title="Verileri yedekle veya geri yükle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Yedek</span></button></div></header>
@@ -21,16 +21,16 @@
 <div class="period-bar"><button id="allFilter" class="period">Tümü</button><button id="dayFilter" class="period">Gün</button><button id="weekFilter" class="period">Hafta</button><button id="monthMode" class="period">Ay</button><button id="yearMode" class="period">Yıl</button></div>
 <div id="calendar" class="calendar-grid"></div><div class="cal-legend"><span><i class="dot"></i> Görüşme var</span><span>Hafta numarası, tüm haftayı seçer.</span></div>
 </section>
-<footer>Veriler yalnızca bu tarayıcıda saklanır. <span>Görüşme Takvimi · v0.1</span></footer>
+<footer>Veriler yalnızca bu tarayıcıda saklanır. <span>Görüşme Takvimi · v0.1.1</span></footer>
 </main>
 <dialog id="editor"><form id="meetingForm"><div class="dialog-head"><h2 id="dialogTitle">Yeni görüşme</h2><button type="button" class="icon-btn" id="closeEditor" aria-label="Kapat">×</button></div><label for="title">Görüşme başlığı</label><input id="title" maxlength="180" required placeholder="Kişi, kurum veya konu">
 <label>Önem sırası</label><div id="priorityPicker" class="priority-picker" role="group" aria-label="Önem sırası"></div><p class="priority-description" id="priorityDescription"></p>
 <label for="created">Kayıt zamanı</label><input id="created" readonly>
-<label>Görüşme zamanı</label><div class="date-fields"><input type="date" id="date" required aria-label="Görüşme tarihi"><input type="time" id="time" required aria-label="Görüşme saati"></div>
+<label>Görüşme zamanı</label><div class="date-fields"><input type="date" id="date" required aria-label="Görüşme tarihi"><div class="time-fields" role="group" aria-label="Görüşme saati, 24 saat biçiminde"><select id="hour" required aria-label="Saat (00–23)"></select><span aria-hidden="true">:</span><select id="minute" required aria-label="Dakika (00–59)"></select></div></div>
 <label for="notes">Görüşme notu</label><textarea id="notes" rows="5" placeholder="Görüşme hakkında notlar..." maxlength="20000"></textarea><p class="error" id="formError" role="alert"></p>
 <div class="dialog-actions"><button type="button" class="outline" id="cancel">Vazgeç</button><button class="primary" type="submit">Kaydet</button></div></form></dialog>
 <dialog id="deleteDialog"><div class="dialog-head"><h2>Görüşmeyi sil</h2></div><p id="deleteMessage"></p><div class="dialog-actions"><button id="cancelDelete" class="outline">Vazgeç</button><button id="confirmDelete" class="danger">Sil</button></div></dialog>
 <dialog id="backupDialog"><div class="dialog-head"><h2>Yedekleme</h2><button class="icon-btn" id="closeBackup" aria-label="Kapat">×</button></div><p>Kayıtlarını JSON dosyası olarak saklayabilir veya eski yedeğini içe aktarabilirsin. İçe aktarma mevcut kayıtları silmez.</p><div class="backup-actions"><button class="primary" id="export">Yedek indir</button><label class="outline import-label" for="importFile">Yedek içe aktar</label><input id="importFile" type="file" accept=".json,application/json" hidden></div><p id="backupStatus" role="status"></p></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="app.js"></script>
+<script src="app.js?v=0.1.1"></script>
 </body></html>
