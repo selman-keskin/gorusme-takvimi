@@ -1,0 +1,13 @@
+# Görüşme Takvimi — Web v0.1
+Bilişim Kalem
+## GitHub Pages ile yayınlama
+1. GitHub üzerinde `gorusme-takvimi` adlı public depo oluşturun.
+2. Arşivi açıp içindeki dosyaları (arşivi değil) deponun köküne yükleyin ve commit edin. `.nojekyll` gizli dosyası dahil.
+3. Settings → Pages → Build and deployment → Source: Deploy from a branch.
+4. Branch: main, Folder: /(root). Save.
+5. Yayının tamamlanmasını bekleyin. Adres: https://KULLANICI-ADI.github.io/gorusme-takvimi/
+## Geliştirme
+Herhangi bir npm bağımlılığı veya sunucu yoktur. HTML, CSS ve JavaScript dosyaları statiktir. Göreli dosya yolları GitHub Pages alt dizinlerini destekler.
+Kayıtlar bu tarayıcının yerel depolamasına yazılır; GitHub'a veya başka bir sunucuya gönderilmez. Tarayıcı verisi temizlenirse silinebilir ve farklı adres/cihazlarda otomatik görünmez. Düzenli olarak JSON yedeği alın.
+## Testler
+Gün, hafta, ay ve yıl filtreleri; kayıt oluşturma ve sayfa yenileme sonrası kalıcılık, web prototipinde tarayıcıyla kontrol edilmiştir. GitHub hesabında henüz canlı yayın yapılmamıştır.
